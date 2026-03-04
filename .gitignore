@@ -1,0 +1,18 @@
+# dataset
+dataset/
+
+# python virtual environment
+venv/
+
+# numpy data
+*.npy
+
+# python cache
+__pycache__/
+
+# video files
+*.mp4
+*.avi
+
+# system files
+.DS_Store
